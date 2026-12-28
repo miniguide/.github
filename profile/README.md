@@ -10,6 +10,6 @@ Founded in 2003 as a pocket-sized print magazine, Miniguide went fully digital i
 
 ### What we're building
 
-The guide runs on a web app and a REST API. The new platform went live in late 2026, and the native apps are retired.
+The guide runs on a Next.js web app and a REST API. The new platform went live in late 2026, and the native apps are retired.
 
 Our repositories are private.
